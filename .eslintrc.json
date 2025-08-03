@@ -23,5 +23,12 @@
   "env": {
     "node": true,
     "es2022": true
-  }
+  },
+  "ignorePatterns": [
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "jest.config.js",
+    "dist/**",
+    "node_modules/**"
+  ]
 }
