@@ -1,0 +1,40 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Config files
+.gitignore
+.eslintrc.json
+tsconfig.json
+jest.config.js
+
+# Development files
+*.log
+.env
+.env.local
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git files
+.git/
+.github/
+
+# Project specific
+.claude/
+.ccproject.json
+.ccusage
+example-metadata-repo/
+
+# Keep only the compiled dist folder, README, and LICENSE

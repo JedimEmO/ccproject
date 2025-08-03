@@ -1,17 +1,24 @@
 {
-  "name": "ccproject",
+  "name": "@jedimemo/ccproject",
   "version": "0.1.0",
   "description": "Claude Code project metadata tool for managing agent files, slash commands, and more",
   "main": "dist/index.js",
   "bin": {
     "ccproject": "./dist/cli.js"
   },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/cli.js",
     "lint": "eslint src --ext .ts",
-    "test": "jest"
+    "test": "jest",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm test && npm run lint"
   },
   "keywords": [
     "claude",
@@ -20,8 +27,16 @@
     "metadata",
     "cli"
   ],
-  "author": "",
+  "author": "jedimemo",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jedimemo/ccproject.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jedimemo/ccproject/issues"
+  },
+  "homepage": "https://github.com/jedimemo/ccproject#readme",
   "dependencies": {
     "commander": "^11.1.0",
     "simple-git": "^3.22.0",

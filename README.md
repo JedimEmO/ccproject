@@ -16,7 +16,11 @@ A TypeScript/Node.js CLI tool for managing Claude Code project metadata includin
 ## Installation
 
 ```bash
-npm install -g ccproject
+# Install globally
+npm install -g @jedimemo/ccproject
+
+# Or use directly with npx
+npx @jedimemo/ccproject init github:awesome/claude-tools
 ```
 
 ## Quick Start
@@ -73,7 +77,7 @@ ccproject st -v                 # Verbose output with details
 ccproject update                # Shows available updates, select which to install
 
 # Update everything
-ccproject update --all          
+ccproject update --all
 
 # Update specific item
 ccproject update command review-branch
@@ -149,7 +153,7 @@ ccproject update command review-branch
 ### Configuration Commands
 - `config show` - Show current configuration
   - `-g, --global` - Show global configuration
-  
+
 - `config set <key> <value>` - Set configuration value
   - `-g, --global` - Set in global configuration
 
@@ -160,7 +164,7 @@ Metadata repositories should follow this structure:
 ```
 metadata-repo/
 ├── commands/              # Slash commands (*.md with frontmatter)
-├── agents/                # Agent files  
+├── agents/                # Agent files
 └── manifest.json         # Optional manifest file
 ```
 
@@ -302,7 +306,7 @@ ccproject supports convenient shortcuts for common git providers:
 
 ```bash
 # 1. Initialize with GitHub shorthand
-ccproject init github:awesome/claude-tools
+ccproject init github:jedimemo/cc-meta
 
 # 2. Explore available items interactively
 ccproject add                     # Interactive browse and install
