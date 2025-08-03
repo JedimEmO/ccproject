@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "name": "Claude Code Metadata Collection",
+  "description": "Example repository with Claude Code commands and memory templates",
+  "items": {
+    "command": [
+      {
+        "type": "command",
+        "name": "commit",
+        "path": "commands/basic/commit.md",
+        "description": "Create a git commit with AI-generated message",
+        "category": "basic"
+      },
+      {
+        "type": "command",
+        "name": "review",
+        "path": "commands/advanced/review.md",
+        "description": "Perform code review on current changes",
+        "category": "advanced"
+      }
+    ],
+    "memory": [
+      {
+        "type": "memory",
+        "name": "react-app",
+        "path": "memory/project/react-app.md",
+        "description": "React application project template",
+        "category": "project"
+      },
+      {
+        "type": "memory",
+        "name": "preferences",
+        "path": "memory/user/preferences.md",
+        "description": "User coding preferences",
+        "category": "user"
+      }
+    ]
+  }
+}
